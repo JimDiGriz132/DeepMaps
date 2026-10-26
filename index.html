@@ -1233,7 +1233,7 @@
             isAdmin = true;
             document.getElementById('adminBtn').classList.add('on');
         } else {
-            await db.auth.signOut();
+            await db.auth.signOut({ scope: 'local' });
             isAdmin = false;
             document.getElementById('adminBtn').classList.remove('on');
         }
