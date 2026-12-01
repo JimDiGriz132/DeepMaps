@@ -5,7 +5,7 @@ on:
     # novi mjesec, pa client-side OOS provjera (new Date().getMonth()) u
     # exportu ispravno prikazuje ribe koje su OOS za NOVI (tekuci) mjesec,
     # a ne za mjesec koji je upravo zavrsio.
-    - cron: '0 3 1 * *'
+    - cron: '17 3 1 * *'
   workflow_dispatch: {}   # omogucuje i rucno pokretanje s GitHub UI-a (Actions tab -> Run workflow)
 jobs:
   export:
